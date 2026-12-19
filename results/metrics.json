@@ -1,0 +1,30 @@
+{
+ "cas_validation": 4,
+ "dice_moyen_foie": 0.9489773808922768,
+ "dice_moyen_tumeur": 0.5247538007644439,
+ "iou_moyen_foie": 0.9033923954668162,
+ "iou_moyen_tumeur": 0.4064813735501166,
+ "dice_par_cas": {
+  "liver_038": {
+   "dice_foie": 0.9700445597554325,
+   "dice_tumeur": 0.0,
+   "n_ref_tumeur_voxels": 0
+  },
+  "liver_060": {
+   "dice_foie": 0.95810629998629,
+   "dice_tumeur": 0.7649600345647009,
+   "n_ref_tumeur_voxels": 11368
+  },
+  "liver_068": {
+   "dice_foie": 0.9254265158968779,
+   "dice_tumeur": 0.7252320310813728,
+   "n_ref_tumeur_voxels": 4888
+  },
+  "liver_077": {
+   "dice_foie": 0.9423321479305067,
+   "dice_tumeur": 0.608823137411702,
+   "n_ref_tumeur_voxels": 4234
+  }
+ },
+ "dice_moyen_tumeur_cas_avec_tumeur": 0.6996717343525919
+}
