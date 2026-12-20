@@ -1,30 +1,62 @@
 {
- "cas_validation": 4,
- "dice_moyen_foie": 0.9489773808922768,
- "dice_moyen_tumeur": 0.5247538007644439,
- "iou_moyen_foie": 0.9033923954668162,
- "iou_moyen_tumeur": 0.4064813735501166,
- "dice_par_cas": {
-  "liver_038": {
-   "dice_foie": 0.9700445597554325,
-   "dice_tumeur": 0.0,
-   "n_ref_tumeur_voxels": 0
+ "execution_1": {
+  "cas_validation": 4,
+  "dice_moyen_foie": 0.9489773808922768,
+  "dice_moyen_tumeur": 0.5247538007644439,
+  "iou_moyen_foie": 0.9033923954668162,
+  "iou_moyen_tumeur": 0.4064813735501166,
+  "dice_par_cas": {
+   "liver_038": {
+    "dice_foie": 0.9700445597554325,
+    "dice_tumeur": 0.0,
+    "n_ref_tumeur_voxels": 0
+   },
+   "liver_060": {
+    "dice_foie": 0.95810629998629,
+    "dice_tumeur": 0.7649600345647009,
+    "n_ref_tumeur_voxels": 11368
+   },
+   "liver_068": {
+    "dice_foie": 0.9254265158968779,
+    "dice_tumeur": 0.7252320310813728,
+    "n_ref_tumeur_voxels": 4888
+   },
+   "liver_077": {
+    "dice_foie": 0.9423321479305067,
+    "dice_tumeur": 0.608823137411702,
+    "n_ref_tumeur_voxels": 4234
+   }
   },
-  "liver_060": {
-   "dice_foie": 0.95810629998629,
-   "dice_tumeur": 0.7649600345647009,
-   "n_ref_tumeur_voxels": 11368
-  },
-  "liver_068": {
-   "dice_foie": 0.9254265158968779,
-   "dice_tumeur": 0.7252320310813728,
-   "n_ref_tumeur_voxels": 4888
-  },
-  "liver_077": {
-   "dice_foie": 0.9423321479305067,
-   "dice_tumeur": 0.608823137411702,
-   "n_ref_tumeur_voxels": 4234
-  }
+  "dice_moyen_tumeur_cas_avec_tumeur": 0.6996717343525919
  },
- "dice_moyen_tumeur_cas_avec_tumeur": 0.6996717343525919
+ "execution_2": {
+  "cas_validation": 4,
+  "dice_moyen_foie": 0.9400452486676456,
+  "dice_moyen_tumeur": 0.4716301010814877,
+  "iou_moyen_foie": 0.8877341326427179,
+  "iou_moyen_tumeur": 0.360549779589446,
+  "dice_par_cas": {
+   "liver_038": {
+    "dice_foie": 0.9675020552065884,
+    "dice_tumeur": 0.0,
+    "n_ref_tumeur_voxels": 0
+   },
+   "liver_060": {
+    "dice_foie": 0.9572411086712327,
+    "dice_tumeur": 0.722041867233852,
+    "n_ref_tumeur_voxels": 11368
+   },
+   "liver_068": {
+    "dice_foie": 0.917462088235754,
+    "dice_tumeur": 0.7797712491590043,
+    "n_ref_tumeur_voxels": 4888
+   },
+   "liver_077": {
+    "dice_foie": 0.9179757425570071,
+    "dice_tumeur": 0.3847072879330944,
+    "n_ref_tumeur_voxels": 4234
+   }
+  },
+  "dice_moyen_tumeur_cas_avec_tumeur": 0.6288401347753169
+ }
 }
