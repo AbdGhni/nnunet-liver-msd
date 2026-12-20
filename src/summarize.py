@@ -47,7 +47,7 @@ for x, t, m in zip(ax, ("Scanner", "Référence", "Prédiction nnU-Net"), (None,
     if m is not None:
         x.imshow(np.ma.masked_where(m.T == 0, m.T), cmap="autumn", alpha=.55, origin="lower", vmin=1, vmax=2)
     x.set_title(t, fontsize=9); x.axis("off")
-fig.suptitle(f"{best}, coupe {bk} (foie en jaune, tumeur en rouge)", fontsize=9)
+fig.suptitle(f"{best}, coupe {bk} (foie en rouge, tumeur en jaune)", fontsize=9)
 fig.tight_layout(); p = os.path.join(a.out, "exemple_validation.jpg"); fig.savefig(p, dpi=110, pil_kwargs={"quality": 80})
 b = base64.b64encode(open(p, "rb").read()).decode()
 print("FIG_B64_LEN=", len(b))
