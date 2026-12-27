@@ -1,0 +1,565 @@
+{
+ "liver_038": {
+  "pli": 0,
+  "dice_foie_entier": 0.9613046845047499,
+  "dice_etiquette_foie": 0.9612587980673049,
+  "tumeur_annotee_ml": 0.0,
+  "tumeur_predite_ml": 0.47500000000000003,
+  "foie_ml": 1692.7160000000001,
+  "dice_tumeur": null,
+  "lesions": [],
+  "lesions_predites": 1,
+  "fausses_lesions": 1
+ },
+ "liver_060": {
+  "pli": 0,
+  "dice_foie_entier": 0.9587771138577392,
+  "dice_etiquette_foie": 0.9573039500674616,
+  "tumeur_annotee_ml": 14.50843715763092,
+  "tumeur_predite_ml": 9.204332229137421,
+  "foie_ml": 2400.5618259937764,
+  "dice_tumeur": 0.7503767491926803,
+  "lesions": [
+   {
+    "diametre_mm": 30.260353947483488,
+    "part_predite": 0.6132,
+    "trouvee": true
+   }
+  ],
+  "lesions_predites": 3,
+  "fausses_lesions": 2
+ },
+ "liver_068": {
+  "pli": 0,
+  "dice_foie_entier": 0.9124884499695276,
+  "dice_etiquette_foie": 0.9118613622490819,
+  "tumeur_annotee_ml": 5.42038220691681,
+  "tumeur_predite_ml": 4.268218313097954,
+  "foie_ml": 1407.9930705578329,
+  "dice_tumeur": 0.7872267368662013,
+  "lesions": [
+   {
+    "diametre_mm": 21.794342063461436,
+    "part_predite": 0.7036,
+    "trouvee": true
+   }
+  ],
+  "lesions_predites": 1,
+  "fausses_lesions": 0
+ },
+ "liver_077": {
+  "pli": 0,
+  "dice_foie_entier": 0.947335483127763,
+  "dice_etiquette_foie": 0.9457462692086145,
+  "tumeur_annotee_ml": 12.912875065803528,
+  "tumeur_predite_ml": 8.515056018829345,
+  "foie_ml": 1899.778533358574,
+  "dice_tumeur": 0.5120979220039852,
+  "lesions": [
+   {
+    "diametre_mm": 28.199715979132694,
+    "part_predite": 0.3675,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 13.077806257765076,
+    "part_predite": 1.0,
+    "trouvee": true
+   }
+  ],
+  "lesions_predites": 3,
+  "fausses_lesions": 1
+ },
+ "liver_012": {
+  "pli": 1,
+  "dice_foie_entier": 0.9534713841616402,
+  "dice_etiquette_foie": 0.9536828064949643,
+  "tumeur_annotee_ml": 0.33820247650146484,
+  "tumeur_predite_ml": 3.8405245780944823,
+  "foie_ml": 1800.541609096527,
+  "dice_tumeur": 0.013113410511218114,
+  "lesions": [
+   {
+    "diametre_mm": 8.644224823212515,
+    "part_predite": 0.081,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 4,
+  "fausses_lesions": 4
+ },
+ "liver_062": {
+  "pli": 1,
+  "dice_foie_entier": 0.9558193267568709,
+  "dice_etiquette_foie": 0.9552921833933682,
+  "tumeur_annotee_ml": 2.6553661370277406,
+  "tumeur_predite_ml": 1.640079084634781,
+  "foie_ml": 1185.1191525399686,
+  "dice_tumeur": 0.1667311411992263,
+  "lesions": [
+   {
+    "diametre_mm": 16.831435815866158,
+    "part_predite": 0.1434,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 6.71713580695856,
+    "part_predite": 0.0,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 6,
+  "fausses_lesions": 5
+ },
+ "liver_066": {
+  "pli": 1,
+  "dice_foie_entier": 0.9664095709715588,
+  "dice_etiquette_foie": 0.9653894482934765,
+  "tumeur_annotee_ml": 5.928311267614365,
+  "tumeur_predite_ml": 0.9503593716621399,
+  "foie_ml": 1713.5411452600956,
+  "dice_tumeur": 0.23125230882896194,
+  "lesions": [
+   {
+    "diametre_mm": 10.327958832106491,
+    "part_predite": 0.0352,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 15.348218384215293,
+    "part_predite": 0.2483,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 15.004065760986954,
+    "part_predite": 0.1724,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 14.536966258685148,
+    "part_predite": 0.0,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 2,
+  "fausses_lesions": 0
+ },
+ "liver_074": {
+  "pli": 1,
+  "dice_foie_entier": 0.7898351896924566,
+  "dice_etiquette_foie": 0.7942505435668145,
+  "tumeur_annotee_ml": 126.76507250213623,
+  "tumeur_predite_ml": 64.47121970272065,
+  "foie_ml": 2540.4240640268326,
+  "dice_tumeur": 0.449826001606139,
+  "lesions": [
+   {
+    "diametre_mm": 62.089308484338964,
+    "part_predite": 0.3335,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 14.00011073158669,
+    "part_predite": 0.8456,
+    "trouvee": true
+   }
+  ],
+  "lesions_predites": 5,
+  "fausses_lesions": 3
+ },
+ "liver_045": {
+  "pli": 2,
+  "dice_foie_entier": 0.615373293064466,
+  "dice_etiquette_foie": 0.607329907259204,
+  "tumeur_annotee_ml": 4.539,
+  "tumeur_predite_ml": 12.065,
+  "foie_ml": 1220.564,
+  "dice_tumeur": 0.0,
+  "lesions": [
+   {
+    "diametre_mm": 20.542526385937222,
+    "part_predite": 0.0,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 10,
+  "fausses_lesions": 10
+ },
+ "liver_051": {
+  "pli": 2,
+  "dice_foie_entier": 0.8482759037333435,
+  "dice_etiquette_foie": 0.8563227075814414,
+  "tumeur_annotee_ml": 305.07761054992676,
+  "tumeur_predite_ml": 36.43002108764649,
+  "foie_ml": 1908.191509552002,
+  "dice_tumeur": 0.19652525946112195,
+  "lesions": [
+   {
+    "diametre_mm": 56.12066140937738,
+    "part_predite": 0.0233,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 31.94221885451064,
+    "part_predite": 0.1154,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 16.102620791152663,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 68.71120062601314,
+    "part_predite": 0.1662,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 22.321547720800694,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 10.918348565894396,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 30.19640829094845,
+    "part_predite": 0.0354,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 15.896076262887698,
+    "part_predite": 0.3345,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 9.108787252909991,
+    "part_predite": 0.0,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 7,
+  "fausses_lesions": 1
+ },
+ "liver_064": {
+  "pli": 2,
+  "dice_foie_entier": 0.881048769745321,
+  "dice_etiquette_foie": 0.92189441365095,
+  "tumeur_annotee_ml": 216.43878449988364,
+  "tumeur_predite_ml": 4.611740278244018,
+  "foie_ml": 2193.2366008117197,
+  "dice_tumeur": 0.026953293714360692,
+  "lesions": [
+   {
+    "diametre_mm": 74.4924322543976,
+    "part_predite": 0.0138,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 4,
+  "fausses_lesions": 1
+ },
+ "liver_079": {
+  "pli": 2,
+  "dice_foie_entier": 0.8913844645647585,
+  "dice_etiquette_foie": 0.8904085751791642,
+  "tumeur_annotee_ml": 17.307191162109376,
+  "tumeur_predite_ml": 5.019752197265625,
+  "foie_ml": 1257.4984086914062,
+  "dice_tumeur": 0.32764505119453924,
+  "lesions": [
+   {
+    "diametre_mm": 14.603566537990176,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 8.651824068547594,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 8.602942663438448,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 8.042906587183824,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 13.961589933266941,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 14.699608227002559,
+    "part_predite": 0.8408,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 8.50347776436341,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 7.870505226771313,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 23.486862400030038,
+    "part_predite": 0.1233,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 20.148054387177893,
+    "part_predite": 0.3323,
+    "trouvee": true
+   }
+  ],
+  "lesions_predites": 4,
+  "fausses_lesions": 1
+ },
+ "liver_061": {
+  "pli": 3,
+  "dice_foie_entier": 0.9361815167777349,
+  "dice_etiquette_foie": 0.935442921346014,
+  "tumeur_annotee_ml": 4.186494419574737,
+  "tumeur_predite_ml": 2.506728140115738,
+  "foie_ml": 1625.9391022372245,
+  "dice_tumeur": 0.6761046761046761,
+  "lesions": [
+   {
+    "diametre_mm": 19.01902920562651,
+    "part_predite": 0.6281,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 10.372567299433978,
+    "part_predite": 0.0,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 1,
+  "fausses_lesions": 0
+ },
+ "liver_071": {
+  "pli": 3,
+  "dice_foie_entier": 0.9298488231745513,
+  "dice_etiquette_foie": 0.915200319948743,
+  "tumeur_annotee_ml": 221.1406273841858,
+  "tumeur_predite_ml": 88.09930515289307,
+  "foie_ml": 1669.2979373931885,
+  "dice_tumeur": 0.5494897473535497,
+  "lesions": [
+   {
+    "diametre_mm": 73.70874096050677,
+    "part_predite": 0.3707,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 8.587069630037977,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 21.44893202035345,
+    "part_predite": 0.6075,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 21.974069229928894,
+    "part_predite": 0.7387,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 7.382781741506928,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 6.287338201310604,
+    "part_predite": 0.0,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 7,
+  "fausses_lesions": 3
+ },
+ "liver_122": {
+  "pli": 3,
+  "dice_foie_entier": 0.9321183742922189,
+  "dice_etiquette_foie": 0.9110619366229904,
+  "tumeur_annotee_ml": 56.90100876045227,
+  "tumeur_predite_ml": 2.4256886558532713,
+  "foie_ml": 1322.7810726070404,
+  "dice_tumeur": 0.07268793942671714,
+  "lesions": [
+   {
+    "diametre_mm": 44.10872906409987,
+    "part_predite": 0.0456,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 8.063451009674232,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 16.18602640719896,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 7.77392608260867,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 17.03007499196033,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 12.565715590772099,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 9.713425120306246,
+    "part_predite": 0.1471,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 9.390064345446019,
+    "part_predite": 0.0806,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 16.740321096022466,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 15.607709741733478,
+    "part_predite": 0.0,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 6.935685684674789,
+    "part_predite": 0.0,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 3,
+  "fausses_lesions": 0
+ },
+ "liver_123": {
+  "pli": 3,
+  "dice_foie_entier": 0.951595561540166,
+  "dice_etiquette_foie": 0.9258738585871455,
+  "tumeur_annotee_ml": 191.58503116035462,
+  "tumeur_predite_ml": 94.88222836875916,
+  "foie_ml": 2426.458904800415,
+  "dice_tumeur": 0.62507764612121,
+  "lesions": [
+   {
+    "diametre_mm": 15.955813733512649,
+    "part_predite": 0.2261,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 18.67368637731166,
+    "part_predite": 0.0052,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 69.87342913422904,
+    "part_predite": 0.4976,
+    "trouvee": true
+   },
+   {
+    "diametre_mm": 23.953992760711625,
+    "part_predite": 0.0168,
+    "trouvee": false
+   },
+   {
+    "diametre_mm": 7.601517071571515,
+    "part_predite": 0.1204,
+    "trouvee": true
+   }
+  ],
+  "lesions_predites": 4,
+  "fausses_lesions": 0
+ },
+ "liver_032": {
+  "pli": 4,
+  "dice_foie_entier": 0.909351662224716,
+  "dice_etiquette_foie": 0.9106941955891413,
+  "tumeur_annotee_ml": 0.0,
+  "tumeur_predite_ml": 6.922,
+  "foie_ml": 2124.505,
+  "dice_tumeur": null,
+  "lesions": [],
+  "lesions_predites": 3,
+  "fausses_lesions": 3
+ },
+ "liver_036": {
+  "pli": 4,
+  "dice_foie_entier": 0.9372610382594926,
+  "dice_etiquette_foie": 0.9335199997501398,
+  "tumeur_annotee_ml": 39.484,
+  "tumeur_predite_ml": 14.827,
+  "foie_ml": 1265.42,
+  "dice_tumeur": 0.3088877023070833,
+  "lesions": [
+   {
+    "diametre_mm": 42.24777489856885,
+    "part_predite": 0.2124,
+    "trouvee": true
+   }
+  ],
+  "lesions_predites": 4,
+  "fausses_lesions": 3
+ },
+ "liver_039": {
+  "pli": 4,
+  "dice_foie_entier": 0.9366793845807792,
+  "dice_etiquette_foie": 0.8851792292478879,
+  "tumeur_annotee_ml": 348.986,
+  "tumeur_predite_ml": 6.9430000000000005,
+  "foie_ml": 3341.433,
+  "dice_tumeur": 0.011654009647991594,
+  "lesions": [
+   {
+    "diametre_mm": 87.35138478232545,
+    "part_predite": 0.0059,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 5,
+  "fausses_lesions": 4
+ },
+ "liver_042": {
+  "pli": 4,
+  "dice_foie_entier": 0.9464699288903946,
+  "dice_etiquette_foie": 0.9480929708328215,
+  "tumeur_annotee_ml": 1.6380000000000001,
+  "tumeur_predite_ml": 4.772,
+  "foie_ml": 1389.5720000000001,
+  "dice_tumeur": 0.0,
+  "lesions": [
+   {
+    "diametre_mm": 14.36473763442434,
+    "part_predite": 0.0,
+    "trouvee": false
+   }
+  ],
+  "lesions_predites": 2,
+  "fausses_lesions": 2
+ }
+}

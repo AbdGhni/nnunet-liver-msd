@@ -1,0 +1,131 @@
+{
+ "patients": 20,
+ "avec_tumeur": 18,
+ "sans_tumeur": [
+  "liver_032",
+  "liver_038"
+ ],
+ "foie_entier": {
+  "n": 20,
+  "moyenne": 0.9080514961945123,
+  "ic95": [
+   0.8683825763832796,
+   0.9367667791533535
+  ],
+  "mediane": 0.936430450679257,
+  "min": 0.615373293064466,
+  "max": 0.9664095709715588
+ },
+ "etiquette_foie": {
+  "n": 20,
+  "moyenne": 0.9042903198468364,
+  "ic95": [
+   0.8643832437523922,
+   0.9328059698902319
+  ],
+  "mediane": 0.9238841361190477,
+  "min": 0.607329907259204,
+  "max": 0.9653894482934765
+ },
+ "tumeur": {
+  "n": 18,
+  "moyenne": 0.3169805330855368,
+  "ic95": [
+   0.19695875060309245,
+   0.4424239868375548
+  ],
+  "mediane": 0.27007000556802263,
+  "min": 0.0,
+  "max": 0.7872267368662013
+ },
+ "tumeur_predite_a_tort_ml": {
+  "liver_038": 0.47500000000000003,
+  "liver_032": 6.922
+ },
+ "lesions": {
+  "annotees": 61,
+  "trouvees": 24,
+  "par_taille": {
+   "moins_10_mm": {
+    "annotees": 17,
+    "trouvees": 2
+   },
+   "10_a_20_mm": {
+    "annotees": 23,
+    "trouvees": 9
+   },
+   "20_mm_et_plus": {
+    "annotees": 21,
+    "trouvees": 13
+   }
+  },
+  "predites": 79,
+  "fausses": 44,
+  "fausses_par_patient_mediane": 1.5
+ },
+ "groupes_de_4": {
+  "dice_foie_entier": {
+   "groupes": 4845,
+   "groupes_sans_valeur": 0,
+   "moyenne_20": 0.9080514961945125,
+   "etendue_95": [
+    0.8234643715164874,
+    0.9520811435072672
+   ],
+   "min": 0.7836332890588967,
+   "max": 0.9605776740227296,
+   "pli_0": 0.9449764328649449,
+   "rang_pli_0": 0.8934984520123839,
+   "part_a_plus_de_0.05": 0.1409700722394221,
+   "part_a_plus_de_0.10": 0.006191950464396285
+  },
+  "dice_tumeur": {
+   "groupes": 4845,
+   "groupes_sans_valeur": 0,
+   "moyenne_20": 0.31698053308553675,
+   "etendue_95": [
+    0.06731946005454666,
+    0.5842770658856372
+   ],
+   "min": 0.0,
+   "max": 0.7688017430294407,
+   "pli_0": 0.6832338026876222,
+   "rang_pli_0": 0.9964912280701754,
+   "part_a_plus_de_0.05": 0.7190918472652219,
+   "part_a_plus_de_0.10": 0.4648090815273478
+  }
+ },
+ "par_pli": {
+  "0": {
+   "dice_foie_entier": 0.9449764328649449,
+   "dice_etiquette_foie": 0.9440425948981157,
+   "dice_tumeur": 0.6832338026876222
+  },
+  "1": {
+   "dice_foie_entier": 0.9163838678956315,
+   "dice_etiquette_foie": 0.9171537454371559,
+   "dice_tumeur": 0.21523071553638634
+  },
+  "2": {
+   "dice_foie_entier": 0.8090206077769723,
+   "dice_etiquette_foie": 0.8189889009176898,
+   "dice_tumeur": 0.13778090109250546
+  },
+  "3": {
+   "dice_foie_entier": 0.9374360689461678,
+   "dice_etiquette_foie": 0.9218947591262232,
+   "dice_tumeur": 0.4808400022515382
+  },
+  "4": {
+   "dice_foie_entier": 0.9324405034888457,
+   "dice_etiquette_foie": 0.9193715988549976,
+   "dice_tumeur": 0.10684723731835828
+  }
+ },
+ "cas": {
+  "centile_5": "liver_045",
+  "centile_50": "liver_066",
+  "centile_95": "liver_060",
+  "sans_tumeur": "liver_038"
+ }
+}
